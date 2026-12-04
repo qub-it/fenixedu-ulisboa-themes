@@ -1,3 +1,5 @@
+- Improvement: Improving sidebar styles in new uilayer backends [#UL-REIT-5288]
+
 2.16.0 (21-10-2026)
 - Refactor: Making compatible with new pebble version [#qubIT-Omnis-10960]
 
