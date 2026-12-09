@@ -1,3 +1,5 @@
+- Bug fix: Correcting how theme uses languages to support new uilayer backends [#UL-REIT-5288]
+
 2.16.1 (04-12-2026)
 - Improvement: Improving sidebar styles in new uilayer backends [#UL-REIT-5288]
 
