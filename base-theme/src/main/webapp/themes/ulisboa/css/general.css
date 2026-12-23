@@ -2541,3 +2541,7 @@ div.announcement div.ann_body span.otherLanguage {
 .card {
 	margin-bottom: 30px;
 }
+
+vaadin-rich-text-editor button {
+    background-color: revert-layer;
+}

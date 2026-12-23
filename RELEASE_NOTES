@@ -1,3 +1,5 @@
+- Bug fix: Correcting issue with vaadin25 rich text editor color selection with this themes [#UL-ISCSP-2729]
+
 2.16.2 (09-12-2026)
 - Bug fix: Correcting how theme uses languages to support new uilayer backends [#UL-REIT-5288]
 
